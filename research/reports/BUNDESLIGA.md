@@ -1,6 +1,6 @@
-# Kalshi Bundesliga history test (Nov 27, 2026)
+# Kalshi Bundesliga history test (Nov 28, 2026)
 
-1194 finished winner markets, priced before each game.
+1209 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -9,13 +9,13 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 37 | 7% | 8% | +1.0% |
-| 10–20¢ | 151 | 15% | 11% | -5.0% |
-| 20–30¢ | 456 | 25% | 24% | -2.5% |
-| 30–40¢ | 198 | 34% | 32% | -4.3% |
-| 40–50¢ | 125 | 44% | 46% | +0.7% |
-| 50–60¢ | 107 | 54% | 54% | -1.4% |
-| 60–70¢ | 60 | 64% | 75% | +9.3% |
-| 70–80¢ | 35 | 73% | 77% | +2.3% |
+| 10–20¢ | 154 | 15% | 12% | -4.6% |
+| 20–30¢ | 462 | 25% | 24% | -2.6% |
+| 30–40¢ | 200 | 35% | 32% | -4.1% |
+| 40–50¢ | 126 | 44% | 47% | +1.1% |
+| 50–60¢ | 108 | 54% | 54% | -2.0% |
+| 60–70¢ | 61 | 64% | 75% | +9.6% |
+| 70–80¢ | 36 | 73% | 75% | +0.2% |
 | 80–90¢ | 17 | 83% | 76% | -7.8% |
 | 90–100¢ | 8 | 91% | 62% | -29.4% |
 

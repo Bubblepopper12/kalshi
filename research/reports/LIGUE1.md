@@ -1,6 +1,6 @@
-# Kalshi Ligue 1 history test (Nov 27, 2026)
+# Kalshi Ligue 1 history test (Nov 28, 2026)
 
-1218 finished winner markets, priced before each game.
+1224 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -10,10 +10,10 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 28 | 7% | 4% | -4.2% |
 | 10–20¢ | 170 | 15% | 11% | -5.1% |
-| 20–30¢ | 446 | 25% | 25% | -1.9% |
+| 20–30¢ | 450 | 25% | 25% | -1.8% |
 | 30–40¢ | 212 | 33% | 34% | -1.0% |
-| 40–50¢ | 132 | 44% | 48% | +1.7% |
-| 50–60¢ | 106 | 54% | 55% | -1.1% |
+| 40–50¢ | 133 | 44% | 47% | +1.3% |
+| 50–60¢ | 107 | 54% | 55% | -0.7% |
 | 60–70¢ | 65 | 64% | 58% | -7.4% |
 | 70–80¢ | 40 | 74% | 70% | -5.1% |
 | 80–90¢ | 18 | 83% | 83% | -0.6% |

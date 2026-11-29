@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T18:56:07+00:00",
+  "generated": "2026-11-29T18:56:17+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -739,8 +739,8 @@
     {
       "code": "BUNDESLIGA",
       "name": "Bundesliga",
-      "markets": 1209,
-      "games": 403,
+      "markets": 1218,
+      "games": 406,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
       "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 7 times in 1,122 prices).",
@@ -751,7 +751,7 @@
         "Big favorites (70\u00a2 and up): 61 bets, 74% won, -5.9% per bet."
       ],
       "error": "",
-      "updated": "2026-11-28T18:32:41+00:00",
+      "updated": "2026-11-29T18:56:17+00:00",
       "buckets": [
         [
           0,
@@ -769,17 +769,17 @@
         ],
         [
           20,
-          462,
-          115.70000000000007,
-          110,
-          -12.02600000000001
+          467,
+          116.90000000000008,
+          113,
+          -10.29300000000001
         ],
         [
           30,
-          200,
-          69.00000000000001,
+          202,
+          69.74000000000002,
           64,
-          -8.238000000000008
+          -9.01200000000001
         ],
         [
           40,
@@ -790,10 +790,10 @@
         ],
         [
           50,
-          108,
-          58.19000000000003,
+          110,
+          59.26000000000003,
           58,
-          -2.121000000000002
+          -3.227000000000002
         ],
         [
           60,
@@ -928,16 +928,16 @@
   "pooled": [
     "## All leagues together",
     "",
-    "19,679 Kalshi markets from 8,184 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "19,688 Kalshi markets from 8,187 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 915 | 5% | 7% | +1.4% |",
     "| 10\u201320\u00a2 | 2133 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4640 | 25% | 25% | -1.8% |",
-    "| 30\u201340\u00a2 | 3019 | 34% | 34% | -2.1% |",
+    "| 20\u201330\u00a2 | 4645 | 25% | 25% | -1.7% |",
+    "| 30\u201340\u00a2 | 3021 | 34% | 34% | -2.1% |",
     "| 40\u201350\u00a2 | 2358 | 44% | 45% | -1.0% |",
-    "| 50\u201360\u00a2 | 1929 | 55% | 53% | -3.4% |",
+    "| 50\u201360\u00a2 | 1931 | 55% | 53% | -3.4% |",
     "| 60\u201370\u00a2 | 1740 | 64% | 63% | -3.4% |",
     "| 70\u201380\u00a2 | 1343 | 74% | 72% | -3.2% |",
     "| 80\u201390\u00a2 | 954 | 84% | 84% | -0.9% |",

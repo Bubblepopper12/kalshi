@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T23:46:11+00:00",
+  "generated": "2026-11-30T23:46:24+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -645,40 +645,40 @@
     {
       "code": "SERIEA",
       "name": "Serie A",
-      "markets": 1518,
-      "games": 506,
+      "markets": 1530,
+      "games": 510,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
-      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 2 times in 1,496 prices).",
+      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 2 times in 1,520 prices).",
       "points": [
-        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1496 prices compared).",
+        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1520 prices compared).",
         "Buying whenever Kalshi was 3+ points cheaper than the books: 2 bets, 0 won, -30.4% per bet after fees.",
-        "Cheap long shots (under 20\u00a2): 272 bets, 13% won, -1.7% per bet.",
-        "Big favorites (70\u00a2 and up): 74 bets, 80% won, +3.3% per bet."
+        "Cheap long shots (under 20\u00a2): 275 bets, 13% won, -1.9% per bet.",
+        "Big favorites (70\u00a2 and up): 75 bets, 80% won, +3.5% per bet."
       ],
       "error": "",
-      "updated": "2026-11-29T18:56:07+00:00",
+      "updated": "2026-11-30T23:46:24+00:00",
       "buckets": [
         [
           0,
-          34,
-          2.58,
+          35,
+          2.66,
           2,
-          -0.7610000000000002
+          -0.8470000000000002
         ],
         [
           10,
-          238,
-          35.78000000000001,
+          240,
+          36.10000000000001,
           34,
-          -3.987000000000004
+          -4.326000000000004
         ],
         [
           20,
-          423,
-          105.57000000000005,
+          428,
+          106.82000000000006,
           94,
-          -17.349
+          -18.668
         ],
         [
           30,
@@ -696,10 +696,10 @@
         ],
         [
           50,
-          108,
-          59.12000000000002,
-          55,
-          -6.053000000000002
+          111,
+          60.73000000000002,
+          58,
+          -4.717000000000002
         ],
         [
           60,
@@ -717,10 +717,10 @@
         ],
         [
           80,
+          14,
+          11.450000000000001,
           13,
-          10.64,
-          12,
-          1.2189999999999999
+          1.3979999999999997
         ],
         [
           90,
@@ -928,19 +928,19 @@
   "pooled": [
     "## All leagues together",
     "",
-    "19,755 Kalshi markets from 8,216 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "19,767 Kalshi markets from 8,220 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
-    "| 0\u201310\u00a2 | 916 | 5% | 7% | +1.4% |",
-    "| 10\u201320\u00a2 | 2137 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4663 | 25% | 25% | -1.8% |",
+    "| 0\u201310\u00a2 | 917 | 5% | 7% | +1.3% |",
+    "| 10\u201320\u00a2 | 2139 | 15% | 14% | -2.0% |",
+    "| 20\u201330\u00a2 | 4668 | 25% | 25% | -1.8% |",
     "| 30\u201340\u00a2 | 3033 | 34% | 34% | -2.0% |",
     "| 40\u201350\u00a2 | 2365 | 44% | 45% | -1.0% |",
-    "| 50\u201360\u00a2 | 1939 | 55% | 53% | -3.4% |",
+    "| 50\u201360\u00a2 | 1942 | 55% | 53% | -3.4% |",
     "| 60\u201370\u00a2 | 1747 | 64% | 63% | -3.4% |",
     "| 70\u201380\u00a2 | 1349 | 74% | 72% | -3.2% |",
-    "| 80\u201390\u00a2 | 958 | 84% | 84% | -0.9% |",
+    "| 80\u201390\u00a2 | 959 | 84% | 84% | -0.8% |",
     "| 90\u2013100\u00a2 | 648 | 95% | 96% | +0.6% |",
     "",
     "Buying whenever Kalshi was 3+ points cheaper than the sportsbooks' closing line, in every league with sportsbook data: 57 bets, 28 won, +4.8% per bet after fees.",

@@ -61,9 +61,9 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## Serie A
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 2 times in 1,520 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 2 times in 1,526 prices).**
 
-- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1520 prices compared).
+- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1526 prices compared).
 - Buying whenever Kalshi was 3+ points cheaper than the books: 2 bets, 0 won, -30.4% per bet after fees.
 - Cheap long shots (under 20¢): 275 bets, 13% won, -1.9% per bet.
 - Big favorites (70¢ and up): 75 bets, 80% won, +3.5% per bet.

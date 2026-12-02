@@ -1,4 +1,4 @@
-# Kalshi Serie A history test (Nov 30, 2026)
+# Kalshi Serie A history test (Dec 2, 2026)
 
 1530 finished winner markets, priced before each game.
 
@@ -25,9 +25,9 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1520 Kalshi prices matched with closing sportsbook lines.
+1526 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.557, sportsbooks 0.558.
+Prediction error (log loss, lower is better): Kalshi 0.557, sportsbooks 0.557.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1491 | 1.9 pts | 35 | 18 | +7.8% |
-| 48 h | 1504 | 1.8 pts | 32 | 15 | +3.4% |
-| 24 h | 1513 | 1.6 pts | 28 | 14 | +4.1% |
-| 6 h | 1514 | 1.1 pts | 6 | 2 | -6.8% |
-| 1 h | 1520 | 1.0 pts | 2 | 0 | -30.4% |
+| 72 h | 1497 | 1.9 pts | 35 | 18 | +7.8% |
+| 48 h | 1510 | 1.8 pts | 32 | 15 | +3.4% |
+| 24 h | 1519 | 1.6 pts | 28 | 14 | +4.1% |
+| 6 h | 1520 | 1.1 pts | 6 | 2 | -6.8% |
+| 1 h | 1526 | 1.0 pts | 2 | 0 | -30.4% |

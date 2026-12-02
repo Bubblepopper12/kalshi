@@ -52,9 +52,9 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## La Liga
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 4 times in 1,535 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 4 times in 1,538 prices).**
 
-- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1535 prices compared).
+- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1538 prices compared).
 - Buying whenever Kalshi was 3+ points cheaper than the books: 4 bets, 1 won, -9.5% per bet after fees.
 - Cheap long shots (under 20¢): 250 bets, 12% won, -1.2% per bet.
 - Big favorites (70¢ and up): 78 bets, 86% won, +5.8% per bet.

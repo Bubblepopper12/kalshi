@@ -1,6 +1,6 @@
-# Kalshi MLS history test (Dec 2, 2026)
+# Kalshi MLS history test (Dec 3, 2026)
 
-2112 finished winner markets, priced before each game.
+2121 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -10,9 +10,9 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 4 | 8% | 0% | -8.6% |
 | 10–20¢ | 212 | 16% | 18% | +0.6% |
-| 20–30¢ | 901 | 25% | 25% | -1.2% |
-| 30–40¢ | 338 | 35% | 33% | -3.4% |
-| 40–50¢ | 298 | 44% | 42% | -3.7% |
+| 20–30¢ | 905 | 25% | 25% | -1.4% |
+| 30–40¢ | 342 | 35% | 33% | -3.2% |
+| 40–50¢ | 299 | 44% | 42% | -3.6% |
 | 50–60¢ | 198 | 54% | 52% | -4.4% |
 | 60–70¢ | 118 | 64% | 64% | -1.9% |
 | 70–80¢ | 41 | 73% | 63% | -11.3% |

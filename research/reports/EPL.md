@@ -1,6 +1,6 @@
-# Kalshi Premier League history test (Dec 2, 2026)
+# Kalshi Premier League history test (Dec 3, 2026)
 
-1503 finished winner markets, priced before each game.
+1527 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -8,14 +8,14 @@ Buying at the pre-game ask price, including Kalshi's fee:
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
-| 0–10¢ | 23 | 6% | 4% | -2.1% |
-| 10–20¢ | 186 | 15% | 16% | -0.2% |
-| 20–30¢ | 611 | 25% | 28% | +1.1% |
-| 30–40¢ | 238 | 34% | 32% | -3.4% |
-| 40–50¢ | 176 | 45% | 43% | -3.3% |
-| 50–60¢ | 123 | 55% | 41% | -14.9% |
-| 60–70¢ | 94 | 64% | 64% | -1.9% |
-| 70–80¢ | 38 | 73% | 68% | -6.2% |
+| 0–10¢ | 24 | 6% | 4% | -2.4% |
+| 10–20¢ | 189 | 15% | 16% | -0.5% |
+| 20–30¢ | 622 | 25% | 28% | +1.1% |
+| 30–40¢ | 239 | 34% | 32% | -3.6% |
+| 40–50¢ | 180 | 45% | 43% | -3.7% |
+| 50–60¢ | 125 | 55% | 42% | -13.9% |
+| 60–70¢ | 95 | 64% | 64% | -1.5% |
+| 70–80¢ | 39 | 73% | 69% | -5.4% |
 | 80–90¢ | 14 | 83% | 79% | -5.9% |
 | 90–100¢ | 0 | | | |
 
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1497 Kalshi prices matched with closing sportsbook lines.
+1524 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.595, sportsbooks 0.595.
+Prediction error (log loss, lower is better): Kalshi 0.594, sportsbooks 0.594.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 86 | 32 | -2.1% |
+| Kalshi any points cheaper than the books | 89 | 33 | -2.5% |
 | Kalshi 3+ points cheaper than the books | 1 | 1 | +38.3% |
 | Kalshi 5+ points cheaper than the books | 0 | 0 | +0.0% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1497 | 1.8 pts | 22 | 10 | +6.2% |
-| 48 h | 1497 | 1.7 pts | 16 | 11 | +26.4% |
-| 24 h | 1497 | 1.7 pts | 20 | 9 | -0.3% |
-| 6 h | 1497 | 1.3 pts | 7 | 2 | -16.3% |
-| 1 h | 1497 | 1.0 pts | 1 | 1 | +38.3% |
+| 72 h | 1524 | 1.8 pts | 22 | 10 | +6.2% |
+| 48 h | 1524 | 1.7 pts | 16 | 11 | +26.4% |
+| 24 h | 1524 | 1.7 pts | 21 | 10 | +1.6% |
+| 6 h | 1524 | 1.3 pts | 8 | 3 | -9.2% |
+| 1 h | 1524 | 1.0 pts | 1 | 1 | +38.3% |

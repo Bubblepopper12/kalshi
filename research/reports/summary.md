@@ -27,12 +27,12 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## Premier League
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,497 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,524 prices).**
 
-- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1497 prices compared).
+- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1524 prices compared).
 - Buying whenever Kalshi was 3+ points cheaper than the books: 1 bets, 1 won, +38.3% per bet after fees.
-- Cheap long shots (under 20¢): 209 bets, 15% won, -0.4% per bet.
-- Big favorites (70¢ and up): 52 bets, 71% won, -6.1% per bet.
+- Cheap long shots (under 20¢): 213 bets, 15% won, -0.7% per bet.
+- Big favorites (70¢ and up): 53 bets, 72% won, -5.6% per bet.
 
 ## Champions League
 
@@ -88,18 +88,18 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## All leagues together
 
-19,830 Kalshi markets from 8,250 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
+19,854 Kalshi markets from 8,258 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
-| 0–10¢ | 917 | 5% | 7% | +1.3% |
-| 10–20¢ | 2142 | 15% | 14% | -2.0% |
-| 20–30¢ | 4676 | 25% | 25% | -1.8% |
-| 30–40¢ | 3046 | 34% | 34% | -1.9% |
-| 40–50¢ | 2376 | 44% | 45% | -1.1% |
-| 50–60¢ | 1948 | 55% | 53% | -3.3% |
-| 60–70¢ | 1759 | 64% | 62% | -3.4% |
-| 70–80¢ | 1356 | 74% | 72% | -3.3% |
+| 0–10¢ | 918 | 5% | 7% | +1.3% |
+| 10–20¢ | 2145 | 15% | 14% | -2.0% |
+| 20–30¢ | 4687 | 25% | 25% | -1.8% |
+| 30–40¢ | 3047 | 34% | 34% | -1.9% |
+| 40–50¢ | 2380 | 44% | 45% | -1.1% |
+| 50–60¢ | 1950 | 55% | 53% | -3.3% |
+| 60–70¢ | 1760 | 64% | 62% | -3.4% |
+| 70–80¢ | 1357 | 74% | 72% | -3.3% |
 | 80–90¢ | 962 | 84% | 84% | -0.9% |
 | 90–100¢ | 648 | 95% | 96% | +0.6% |
 

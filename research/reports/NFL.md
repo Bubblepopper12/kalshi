@@ -1,6 +1,6 @@
-# Kalshi NFL history test (Dec 3, 2026)
+# Kalshi NFL history test (Dec 4, 2026)
 
-1106 finished winner markets, priced before each game.
+1108 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -13,7 +13,7 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | 20–30¢ | 117 | 25% | 26% | +0.3% |
 | 30–40¢ | 175 | 35% | 41% | +3.7% |
 | 40–50¢ | 191 | 44% | 45% | -0.9% |
-| 50–60¢ | 172 | 55% | 50% | -6.7% |
+| 50–60¢ | 174 | 55% | 50% | -6.7% |
 | 60–70¢ | 193 | 64% | 62% | -3.3% |
 | 70–80¢ | 129 | 74% | 71% | -4.2% |
 | 80–90¢ | 63 | 84% | 84% | -0.8% |
@@ -25,9 +25,9 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from nflverse (closing moneylines).
 
-918 Kalshi prices matched with closing sportsbook lines.
+920 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.614, sportsbooks 0.609.
+Prediction error (log loss, lower is better): Kalshi 0.615, sportsbooks 0.609.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 916 | 2.3 pts | 37 | 26 | +7.9% |
-| 48 h | 916 | 2.0 pts | 23 | 14 | -2.2% |
-| 24 h | 916 | 1.6 pts | 12 | 10 | +12.2% |
-| 6 h | 916 | 1.3 pts | 7 | 4 | -11.6% |
-| 1 h | 916 | 1.2 pts | 1 | 1 | +10.3% |
+| 72 h | 918 | 2.3 pts | 38 | 26 | +6.4% |
+| 48 h | 918 | 2.0 pts | 24 | 14 | -4.0% |
+| 24 h | 918 | 1.6 pts | 13 | 10 | +7.5% |
+| 6 h | 918 | 1.3 pts | 7 | 4 | -11.6% |
+| 1 h | 918 | 1.2 pts | 1 | 1 | +10.3% |

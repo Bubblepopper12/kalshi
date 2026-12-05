@@ -1,6 +1,6 @@
-# Kalshi Premier League history test (Dec 4, 2026)
+# Kalshi Premier League history test (Dec 5, 2026)
 
-1530 finished winner markets, priced before each game.
+1545 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -9,13 +9,13 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 24 | 6% | 4% | -2.4% |
-| 10–20¢ | 189 | 15% | 16% | -0.5% |
-| 20–30¢ | 624 | 25% | 28% | +1.2% |
+| 10–20¢ | 194 | 15% | 16% | -0.4% |
+| 20–30¢ | 629 | 25% | 28% | +1.3% |
 | 30–40¢ | 239 | 34% | 32% | -3.6% |
-| 40–50¢ | 180 | 45% | 43% | -3.7% |
+| 40–50¢ | 181 | 45% | 43% | -3.9% |
 | 50–60¢ | 126 | 55% | 42% | -14.3% |
-| 60–70¢ | 95 | 64% | 64% | -1.5% |
-| 70–80¢ | 39 | 73% | 69% | -5.4% |
+| 60–70¢ | 98 | 64% | 64% | -1.4% |
+| 70–80¢ | 40 | 73% | 68% | -7.1% |
 | 80–90¢ | 14 | 83% | 79% | -5.9% |
 | 90–100¢ | 0 | | | |
 

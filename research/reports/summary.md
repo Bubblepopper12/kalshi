@@ -88,16 +88,16 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## All leagues together
 
-19,909 Kalshi markets from 8,280 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
+19,918 Kalshi markets from 8,283 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 918 | 5% | 7% | +1.3% |
 | 10–20¢ | 2155 | 15% | 14% | -2.0% |
-| 20–30¢ | 4703 | 25% | 25% | -1.8% |
-| 30–40¢ | 3053 | 34% | 34% | -1.9% |
-| 40–50¢ | 2384 | 44% | 45% | -1.1% |
-| 50–60¢ | 1955 | 55% | 53% | -3.3% |
+| 20–30¢ | 4708 | 25% | 25% | -1.8% |
+| 30–40¢ | 3054 | 34% | 34% | -1.9% |
+| 40–50¢ | 2385 | 44% | 45% | -1.1% |
+| 50–60¢ | 1957 | 55% | 53% | -3.3% |
 | 60–70¢ | 1765 | 64% | 63% | -3.3% |
 | 70–80¢ | 1363 | 74% | 72% | -3.2% |
 | 80–90¢ | 965 | 84% | 84% | -1.0% |

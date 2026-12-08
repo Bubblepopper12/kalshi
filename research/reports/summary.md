@@ -4,12 +4,12 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## NFL
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 944 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 946 prices).**
 
-- Kalshi's pre-game prices were less accurate than the sportsbooks' closing lines (944 prices compared), so Kalshi sometimes lags the books.
+- Kalshi's pre-game prices were less accurate than the sportsbooks' closing lines (946 prices compared), so Kalshi sometimes lags the books.
 - Buying whenever Kalshi was 3+ points cheaper than the books: 3 bets, 2 won, +36.0% per bet after fees.
 - Cheap long shots (under 20¢): 57 bets, 7% won, -7.9% per bet.
-- Big favorites (70¢ and up): 210 bets, 77% won, -2.5% per bet.
+- Big favorites (70¢ and up): 211 bets, 77% won, -2.4% per bet.
 
 ## College football / CFP
 
@@ -88,18 +88,18 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## All leagues together
 
-20,120 Kalshi markets from 8,362 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
+20,122 Kalshi markets from 8,363 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 923 | 5% | 7% | +1.3% |
 | 10–20¢ | 2186 | 15% | 14% | -1.9% |
 | 20–30¢ | 4768 | 25% | 25% | -1.8% |
-| 30–40¢ | 3075 | 34% | 34% | -1.9% |
+| 30–40¢ | 3076 | 34% | 34% | -1.9% |
 | 40–50¢ | 2406 | 44% | 45% | -1.0% |
 | 50–60¢ | 1976 | 55% | 53% | -3.4% |
 | 60–70¢ | 1779 | 64% | 62% | -3.6% |
-| 70–80¢ | 1385 | 74% | 72% | -3.2% |
+| 70–80¢ | 1386 | 74% | 72% | -3.2% |
 | 80–90¢ | 971 | 84% | 84% | -1.0% |
 | 90–100¢ | 651 | 94% | 96% | +0.6% |
 

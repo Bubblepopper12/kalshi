@@ -25,7 +25,7 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1872 Kalshi prices matched with closing sportsbook lines.
+1875 Kalshi prices matched with closing sportsbook lines.
 
 Prediction error (log loss, lower is better): Kalshi 0.595, sportsbooks 0.593.
 

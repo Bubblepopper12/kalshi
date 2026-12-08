@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T00:04:38+00:00",
+  "generated": "2026-12-08T00:04:52+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -279,15 +279,15 @@
       "games": 520,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
-      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,527 prices).",
+      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,557 prices).",
       "points": [
-        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1527 prices compared).",
+        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1557 prices compared).",
         "Buying whenever Kalshi was 3+ points cheaper than the books: 1 bets, 1 won, +38.3% per bet after fees.",
         "Cheap long shots (under 20\u00a2): 218 bets, 15% won, -0.6% per bet.",
         "Big favorites (70\u00a2 and up): 54 bets, 70% won, -6.8% per bet."
       ],
       "error": "",
-      "updated": "2026-12-06T18:55:02+00:00",
+      "updated": "2026-12-08T00:04:52+00:00",
       "buckets": [
         [
           0,
@@ -306,9 +306,9 @@
         [
           20,
           637,
-          161.35000000000002,
+          161.39000000000001,
           180,
-          9.870000000000008
+          9.829000000000008
         ],
         [
           30,
@@ -326,17 +326,17 @@
         ],
         [
           50,
-          128,
-          69.78000000000002,
-          53,
-          -19.069000000000006
+          129,
+          70.35000000000001,
+          54,
+          -18.657000000000007
         ],
         [
           60,
-          98,
-          62.72999999999996,
-          63,
-          -1.3450000000000024
+          97,
+          62.12999999999996,
+          62,
+          -1.7280000000000029
         ],
         [
           70,
@@ -937,8 +937,8 @@
     "| 20\u201330\u00a2 | 4759 | 25% | 25% | -1.8% |",
     "| 30\u201340\u00a2 | 3070 | 34% | 34% | -1.9% |",
     "| 40\u201350\u00a2 | 2403 | 44% | 45% | -1.1% |",
-    "| 50\u201360\u00a2 | 1973 | 55% | 53% | -3.4% |",
-    "| 60\u201370\u00a2 | 1778 | 64% | 62% | -3.5% |",
+    "| 50\u201360\u00a2 | 1974 | 55% | 53% | -3.4% |",
+    "| 60\u201370\u00a2 | 1777 | 64% | 62% | -3.5% |",
     "| 70\u201380\u00a2 | 1383 | 74% | 72% | -3.3% |",
     "| 80\u201390\u00a2 | 971 | 84% | 84% | -1.0% |",
     "| 90\u2013100\u00a2 | 651 | 94% | 96% | +0.6% |",

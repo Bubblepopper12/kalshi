@@ -1,6 +1,6 @@
-# Kalshi NFL history test (Dec 6, 2026)
+# Kalshi NFL history test (Dec 8, 2026)
 
-1108 finished winner markets, priced before each game.
+1132 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -8,16 +8,16 @@ Buying at the pre-game ask price, including Kalshi's fee:
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
-| 0–10¢ | 4 | 5% | 25% | +19.7% |
+| 0–10¢ | 5 | 6% | 20% | +13.8% |
 | 10–20¢ | 52 | 15% | 6% | -10.0% |
-| 20–30¢ | 117 | 25% | 26% | +0.3% |
-| 30–40¢ | 175 | 35% | 41% | +3.7% |
-| 40–50¢ | 191 | 44% | 45% | -0.9% |
-| 50–60¢ | 174 | 55% | 50% | -6.7% |
-| 60–70¢ | 193 | 64% | 62% | -3.3% |
-| 70–80¢ | 129 | 74% | 71% | -4.2% |
-| 80–90¢ | 63 | 84% | 84% | -0.8% |
-| 90–100¢ | 10 | 91% | 100% | +8.6% |
+| 20–30¢ | 124 | 25% | 27% | +0.3% |
+| 30–40¢ | 177 | 35% | 41% | +4.4% |
+| 40–50¢ | 193 | 44% | 45% | -0.8% |
+| 50–60¢ | 175 | 55% | 50% | -7.0% |
+| 60–70¢ | 196 | 64% | 62% | -3.8% |
+| 70–80¢ | 135 | 74% | 72% | -3.7% |
+| 80–90¢ | 64 | 84% | 83% | -2.1% |
+| 90–100¢ | 11 | 91% | 100% | +8.5% |
 
 If cheap buckets win less often than their price, longshots are overpriced.
 
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from nflverse (closing moneylines).
 
-920 Kalshi prices matched with closing sportsbook lines.
+944 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.615, sportsbooks 0.609.
+Prediction error (log loss, lower is better): Kalshi 0.616, sportsbooks 0.611.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 88 | 69 | +1.0% |
+| Kalshi any points cheaper than the books | 89 | 70 | +1.0% |
 | Kalshi 3+ points cheaper than the books | 3 | 2 | +36.0% |
 | Kalshi 5+ points cheaper than the books | 2 | 1 | +48.9% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 918 | 2.3 pts | 38 | 26 | +6.4% |
-| 48 h | 918 | 2.0 pts | 24 | 14 | -4.0% |
-| 24 h | 918 | 1.6 pts | 13 | 10 | +7.5% |
-| 6 h | 918 | 1.3 pts | 7 | 4 | -11.6% |
-| 1 h | 918 | 1.2 pts | 1 | 1 | +10.3% |
+| 72 h | 942 | 2.3 pts | 39 | 27 | +7.0% |
+| 48 h | 942 | 2.0 pts | 24 | 14 | -4.0% |
+| 24 h | 942 | 1.6 pts | 13 | 10 | +7.5% |
+| 6 h | 942 | 1.3 pts | 7 | 4 | -11.6% |
+| 1 h | 942 | 1.2 pts | 1 | 1 | +10.3% |

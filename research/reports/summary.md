@@ -70,9 +70,9 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## Bundesliga
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 7 times in 1,149 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 7 times in 1,176 prices).**
 
-- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1149 prices compared).
+- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1176 prices compared).
 - Buying whenever Kalshi was 3+ points cheaper than the books: 7 bets, 2 won, -6.8% per bet after fees.
 - Cheap long shots (under 20¢): 197 bets, 11% won, -3.3% per bet.
 - Big favorites (70¢ and up): 63 bets, 75% won, -5.1% per bet.

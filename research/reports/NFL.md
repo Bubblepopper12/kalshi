@@ -1,4 +1,4 @@
-# Kalshi NFL history test (Dec 8, 2026)
+# Kalshi NFL history test (Dec 10, 2026)
 
 1134 finished winner markets, priced before each game.
 

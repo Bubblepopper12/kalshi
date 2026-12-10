@@ -1,4 +1,4 @@
-# Kalshi Ligue 1 history test (Dec 8, 2026)
+# Kalshi Ligue 1 history test (Dec 10, 2026)
 
 1272 finished winner markets, priced before each game.
 

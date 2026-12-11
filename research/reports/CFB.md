@@ -1,4 +1,4 @@
-# Kalshi College football / CFP history test (Dec 10, 2026)
+# Kalshi College football / CFP history test (Dec 11, 2026)
 
 4996 finished winner markets, priced before each game.
 

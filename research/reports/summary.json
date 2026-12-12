@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T03:48:14+00:00",
+  "generated": "2026-12-12T03:48:25+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -739,8 +739,8 @@
     {
       "code": "BUNDESLIGA",
       "name": "Bundesliga",
-      "markets": 1248,
-      "games": 416,
+      "markets": 1251,
+      "games": 417,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
       "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 7 times in 1,176 prices).",
@@ -751,7 +751,7 @@
         "Big favorites (70\u00a2 and up): 63 bets, 75% won, -5.1% per bet."
       ],
       "error": "",
-      "updated": "2026-12-11T03:56:49+00:00",
+      "updated": "2026-12-12T03:48:25+00:00",
       "buckets": [
         [
           0,
@@ -769,24 +769,24 @@
         ],
         [
           20,
-          478,
-          119.65000000000006,
+          479,
+          119.92000000000006,
           115,
-          -11.192000000000009
+          -11.47600000000001
         ],
         [
           30,
-          206,
-          71.07000000000002,
-          66,
-          -8.405000000000008
+          207,
+          71.37000000000002,
+          67,
+          -7.720000000000008
         ],
         [
           40,
-          130,
-          57.34999999999997,
+          131,
+          57.78999999999997,
           61,
-          1.3440000000000014
+          0.8860000000000015
         ],
         [
           50,
@@ -928,15 +928,15 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,227 Kalshi markets from 8,405 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,230 Kalshi markets from 8,406 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 925 | 5% | 7% | +1.4% |",
     "| 10\u201320\u00a2 | 2190 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4798 | 25% | 25% | -1.7% |",
-    "| 30\u201340\u00a2 | 3097 | 34% | 34% | -1.9% |",
-    "| 40\u201350\u00a2 | 2425 | 44% | 45% | -1.1% |",
+    "| 20\u201330\u00a2 | 4799 | 25% | 25% | -1.7% |",
+    "| 30\u201340\u00a2 | 3098 | 34% | 34% | -1.9% |",
+    "| 40\u201350\u00a2 | 2426 | 44% | 45% | -1.1% |",
     "| 50\u201360\u00a2 | 1988 | 55% | 53% | -3.5% |",
     "| 60\u201370\u00a2 | 1789 | 64% | 62% | -3.6% |",
     "| 70\u201380\u00a2 | 1390 | 74% | 72% | -3.2% |",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T02:23:39+00:00",
+  "generated": "2026-12-13T02:23:56+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -275,8 +275,8 @@
     {
       "code": "EPL",
       "name": "Premier League",
-      "markets": 1560,
-      "games": 520,
+      "markets": 1572,
+      "games": 524,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
       "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,557 prices).",
@@ -287,7 +287,7 @@
         "Big favorites (70\u00a2 and up): 54 bets, 70% won, -6.8% per bet."
       ],
       "error": "",
-      "updated": "2026-12-12T03:47:37+00:00",
+      "updated": "2026-12-13T02:23:56+00:00",
       "buckets": [
         [
           0,
@@ -305,31 +305,31 @@
         ],
         [
           20,
-          637,
-          161.39000000000001,
-          180,
-          9.829000000000008
+          644,
+          163.13,
+          182,
+          9.99300000000001
         ],
         [
           30,
-          241,
-          81.29999999999994,
+          242,
+          81.60999999999994,
           77,
-          -8.149000000000006
+          -8.474000000000006
         ],
         [
           40,
-          184,
-          82.20999999999992,
-          77,
-          -8.486999999999998
+          186,
+          83.10999999999993,
+          79,
+          -7.422999999999998
         ],
         [
           50,
-          129,
-          70.35000000000001,
+          131,
+          71.44000000000001,
           54,
-          -18.657000000000007
+          -19.782000000000007
         ],
         [
           60,
@@ -928,16 +928,16 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,245 Kalshi markets from 8,413 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,257 Kalshi markets from 8,417 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 925 | 5% | 7% | +1.4% |",
     "| 10\u201320\u00a2 | 2191 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4804 | 25% | 25% | -1.7% |",
-    "| 30\u201340\u00a2 | 3099 | 34% | 34% | -1.9% |",
-    "| 40\u201350\u00a2 | 2427 | 44% | 45% | -1.1% |",
-    "| 50\u201360\u00a2 | 1989 | 55% | 53% | -3.5% |",
+    "| 20\u201330\u00a2 | 4811 | 25% | 25% | -1.7% |",
+    "| 30\u201340\u00a2 | 3100 | 34% | 34% | -1.9% |",
+    "| 40\u201350\u00a2 | 2429 | 44% | 45% | -1.0% |",
+    "| 50\u201360\u00a2 | 1991 | 55% | 53% | -3.5% |",
     "| 60\u201370\u00a2 | 1790 | 64% | 62% | -3.6% |",
     "| 70\u201380\u00a2 | 1392 | 74% | 72% | -3.2% |",
     "| 80\u201390\u00a2 | 977 | 84% | 84% | -1.1% |",

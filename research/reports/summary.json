@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T02:24:07+00:00",
+  "generated": "2026-12-13T02:24:20+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -551,47 +551,47 @@
     {
       "code": "LALIGA",
       "name": "La Liga",
-      "markets": 1592,
-      "games": 532,
+      "markets": 1604,
+      "games": 536,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
       "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 4 times in 1,574 prices).",
       "points": [
         "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1574 prices compared).",
         "Buying whenever Kalshi was 3+ points cheaper than the books: 4 bets, 1 won, -9.5% per bet after fees.",
-        "Cheap long shots (under 20\u00a2): 259 bets, 12% won, -1.3% per bet.",
-        "Big favorites (70\u00a2 and up): 81 bets, 86% won, +6.5% per bet."
+        "Cheap long shots (under 20\u00a2): 263 bets, 13% won, -1.1% per bet.",
+        "Big favorites (70\u00a2 and up): 82 bets, 87% won, +6.6% per bet."
       ],
       "error": "",
-      "updated": "2026-12-12T03:48:01+00:00",
+      "updated": "2026-12-13T02:24:20+00:00",
       "buckets": [
         [
           0,
-          68,
-          4.379999999999999,
+          70,
+          4.5299999999999985,
           2,
-          -2.6960000000000015
+          -2.8560000000000016
         ],
         [
           10,
-          191,
-          28.910000000000004,
-          30,
-          -0.6910000000000031
+          193,
+          29.240000000000002,
+          31,
+          -0.04100000000000312
         ],
         [
           20,
-          492,
-          125.32000000000019,
-          115,
-          -17.122000000000025
+          495,
+          126.04000000000019,
+          116,
+          -16.882000000000026
         ],
         [
           30,
-          393,
-          130.12999999999977,
+          395,
+          130.84999999999977,
           123,
-          -13.356999999999994
+          -14.109999999999994
         ],
         [
           40,
@@ -602,17 +602,17 @@
         ],
         [
           50,
-          118,
-          64.18000000000004,
-          63,
-          -3.2920000000000047
+          119,
+          64.76000000000003,
+          64,
+          -2.8900000000000046
         ],
         [
           60,
-          60,
-          38.510000000000005,
+          61,
+          39.2,
           38,
-          -1.498000000000002
+          -2.203000000000002
         ],
         [
           70,
@@ -623,10 +623,10 @@
         ],
         [
           80,
+          34,
+          28.210000000000004,
           33,
-          27.350000000000005,
-          32,
-          4.308999999999998
+          4.439999999999999
         ],
         [
           90,
@@ -928,19 +928,19 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,260 Kalshi markets from 8,418 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,272 Kalshi markets from 8,422 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
-    "| 0\u201310\u00a2 | 925 | 5% | 7% | +1.4% |",
-    "| 10\u201320\u00a2 | 2191 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4813 | 25% | 25% | -1.7% |",
-    "| 30\u201340\u00a2 | 3100 | 34% | 34% | -1.9% |",
+    "| 0\u201310\u00a2 | 927 | 5% | 7% | +1.4% |",
+    "| 10\u201320\u00a2 | 2193 | 15% | 14% | -1.9% |",
+    "| 20\u201330\u00a2 | 4816 | 25% | 25% | -1.7% |",
+    "| 30\u201340\u00a2 | 3102 | 34% | 34% | -1.9% |",
     "| 40\u201350\u00a2 | 2430 | 44% | 45% | -1.0% |",
-    "| 50\u201360\u00a2 | 1991 | 55% | 53% | -3.5% |",
-    "| 60\u201370\u00a2 | 1790 | 64% | 62% | -3.6% |",
+    "| 50\u201360\u00a2 | 1992 | 55% | 53% | -3.5% |",
+    "| 60\u201370\u00a2 | 1791 | 64% | 62% | -3.6% |",
     "| 70\u201380\u00a2 | 1392 | 74% | 72% | -3.2% |",
-    "| 80\u201390\u00a2 | 977 | 84% | 84% | -1.1% |",
+    "| 80\u201390\u00a2 | 978 | 84% | 84% | -1.0% |",
     "| 90\u2013100\u00a2 | 651 | 94% | 96% | +0.6% |",
     "",
     "Buying whenever Kalshi was 3+ points cheaper than the sportsbooks' closing line, in every league with sportsbook data: 57 bets, 28 won, +4.8% per bet after fees.",

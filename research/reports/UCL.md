@@ -1,4 +1,4 @@
-# Kalshi Champions League history test (Dec 12, 2026)
+# Kalshi Champions League history test (Dec 13, 2026)
 
 1161 finished winner markets, priced before each game.
 

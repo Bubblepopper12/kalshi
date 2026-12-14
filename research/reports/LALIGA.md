@@ -1,6 +1,6 @@
-# Kalshi La Liga history test (Dec 13, 2026)
+# Kalshi La Liga history test (Dec 14, 2026)
 
-1604 finished winner markets, priced before each game.
+1616 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -8,15 +8,15 @@ Buying at the pre-game ask price, including Kalshi's fee:
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
-| 0–10¢ | 70 | 6% | 3% | -4.1% |
-| 10–20¢ | 193 | 15% | 16% | -0.0% |
-| 20–30¢ | 495 | 25% | 23% | -3.4% |
+| 0–10¢ | 72 | 6% | 3% | -4.2% |
+| 10–20¢ | 196 | 15% | 16% | +0.2% |
+| 20–30¢ | 498 | 25% | 23% | -3.4% |
 | 30–40¢ | 395 | 33% | 31% | -3.6% |
-| 40–50¢ | 189 | 44% | 46% | -0.0% |
+| 40–50¢ | 190 | 44% | 46% | -0.3% |
 | 50–60¢ | 119 | 54% | 54% | -2.4% |
-| 60–70¢ | 61 | 64% | 62% | -3.6% |
-| 70–80¢ | 43 | 74% | 77% | +1.3% |
-| 80–90¢ | 34 | 83% | 97% | +13.1% |
+| 60–70¢ | 62 | 64% | 63% | -3.0% |
+| 70–80¢ | 44 | 74% | 75% | -0.4% |
+| 80–90¢ | 35 | 83% | 97% | +13.0% |
 | 90–100¢ | 5 | 91% | 100% | +8.2% |
 
 If cheap buckets win less often than their price, longshots are overpriced.

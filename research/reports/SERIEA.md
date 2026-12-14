@@ -1,6 +1,6 @@
-# Kalshi Serie A history test (Dec 13, 2026)
+# Kalshi Serie A history test (Dec 14, 2026)
 
-1572 finished winner markets, priced before each game.
+1584 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -8,14 +8,14 @@ Buying at the pre-game ask price, including Kalshi's fee:
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
-| 0–10¢ | 36 | 8% | 6% | -2.6% |
-| 10–20¢ | 249 | 15% | 15% | -1.1% |
-| 20–30¢ | 439 | 25% | 22% | -4.4% |
-| 30–40¢ | 402 | 33% | 29% | -5.5% |
-| 40–50¢ | 159 | 44% | 57% | +10.6% |
-| 50–60¢ | 114 | 55% | 52% | -4.8% |
+| 0–10¢ | 37 | 8% | 5% | -2.8% |
+| 10–20¢ | 250 | 15% | 15% | -0.8% |
+| 20–30¢ | 443 | 25% | 22% | -4.2% |
+| 30–40¢ | 404 | 33% | 29% | -5.4% |
+| 40–50¢ | 161 | 44% | 56% | +9.9% |
+| 50–60¢ | 115 | 55% | 51% | -5.2% |
 | 60–70¢ | 96 | 65% | 65% | -1.7% |
-| 70–80¢ | 63 | 74% | 76% | +1.1% |
+| 70–80¢ | 64 | 74% | 75% | -0.1% |
 | 80–90¢ | 14 | 82% | 93% | +10.0% |
 | 90–100¢ | 0 | | | |
 

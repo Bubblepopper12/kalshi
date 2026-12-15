@@ -61,12 +61,12 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## Serie A
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 2 times in 1,556 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 2 times in 1,586 prices).**
 
-- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1556 prices compared).
+- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1586 prices compared).
 - Buying whenever Kalshi was 3+ points cheaper than the books: 2 bets, 0 won, -30.4% per bet after fees.
-- Cheap long shots (under 20¢): 287 bets, 14% won, -1.1% per bet.
-- Big favorites (70¢ and up): 78 bets, 78% won, +1.7% per bet.
+- Cheap long shots (under 20¢): 289 bets, 14% won, -0.8% per bet.
+- Big favorites (70¢ and up): 79 bets, 77% won, +0.7% per bet.
 
 ## Bundesliga
 
@@ -88,18 +88,18 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## All leagues together
 
-20,455 Kalshi markets from 8,496 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
+20,461 Kalshi markets from 8,498 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 931 | 5% | 7% | +1.3% |
-| 10–20¢ | 2205 | 15% | 14% | -1.9% |
-| 20–30¢ | 4862 | 25% | 25% | -1.7% |
+| 10–20¢ | 2207 | 15% | 14% | -1.9% |
+| 20–30¢ | 4864 | 25% | 25% | -1.7% |
 | 30–40¢ | 3135 | 34% | 34% | -1.9% |
 | 40–50¢ | 2459 | 44% | 45% | -1.0% |
-| 50–60¢ | 2017 | 55% | 53% | -3.7% |
+| 50–60¢ | 2018 | 55% | 53% | -3.6% |
 | 60–70¢ | 1808 | 64% | 62% | -3.5% |
-| 70–80¢ | 1405 | 74% | 72% | -3.3% |
+| 70–80¢ | 1406 | 74% | 72% | -3.3% |
 | 80–90¢ | 981 | 84% | 84% | -1.0% |
 | 90–100¢ | 652 | 94% | 96% | +0.6% |
 

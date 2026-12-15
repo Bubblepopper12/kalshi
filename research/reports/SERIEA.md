@@ -1,6 +1,6 @@
-# Kalshi Serie A history test (Dec 14, 2026)
+# Kalshi Serie A history test (Dec 15, 2026)
 
-1584 finished winner markets, priced before each game.
+1590 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -9,13 +9,13 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 37 | 8% | 5% | -2.8% |
-| 10–20¢ | 250 | 15% | 15% | -0.8% |
-| 20–30¢ | 443 | 25% | 22% | -4.2% |
+| 10–20¢ | 252 | 15% | 15% | -0.5% |
+| 20–30¢ | 445 | 25% | 22% | -4.3% |
 | 30–40¢ | 404 | 33% | 29% | -5.4% |
 | 40–50¢ | 161 | 44% | 56% | +9.9% |
-| 50–60¢ | 115 | 55% | 51% | -5.2% |
+| 50–60¢ | 116 | 55% | 52% | -4.8% |
 | 60–70¢ | 96 | 65% | 65% | -1.7% |
-| 70–80¢ | 64 | 74% | 75% | -0.1% |
+| 70–80¢ | 65 | 74% | 74% | -1.2% |
 | 80–90¢ | 14 | 82% | 93% | +10.0% |
 | 90–100¢ | 0 | | | |
 
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1556 Kalshi prices matched with closing sportsbook lines.
+1586 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.559, sportsbooks 0.560.
+Prediction error (log loss, lower is better): Kalshi 0.562, sportsbooks 0.563.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 102 | 42 | -0.6% |
+| Kalshi any points cheaper than the books | 104 | 42 | -1.5% |
 | Kalshi 3+ points cheaper than the books | 2 | 0 | -30.4% |
 | Kalshi 5+ points cheaper than the books | 0 | 0 | +0.0% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1527 | 1.9 pts | 35 | 18 | +7.8% |
-| 48 h | 1540 | 1.7 pts | 33 | 16 | +5.7% |
-| 24 h | 1549 | 1.6 pts | 29 | 15 | +6.7% |
-| 6 h | 1550 | 1.1 pts | 6 | 2 | -6.8% |
-| 1 h | 1556 | 1.0 pts | 2 | 0 | -30.4% |
+| 72 h | 1557 | 1.9 pts | 35 | 18 | +7.8% |
+| 48 h | 1570 | 1.7 pts | 33 | 16 | +5.7% |
+| 24 h | 1579 | 1.6 pts | 29 | 15 | +6.7% |
+| 6 h | 1580 | 1.1 pts | 6 | 2 | -6.8% |
+| 1 h | 1586 | 1.0 pts | 2 | 0 | -30.4% |

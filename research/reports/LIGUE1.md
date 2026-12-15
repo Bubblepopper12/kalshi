@@ -1,4 +1,4 @@
-# Kalshi Ligue 1 history test (Dec 14, 2026)
+# Kalshi Ligue 1 history test (Dec 15, 2026)
 
 1299 finished winner markets, priced before each game.
 
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1140 Kalshi prices matched with closing sportsbook lines.
+1161 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.570, sportsbooks 0.571.
+Prediction error (log loss, lower is better): Kalshi 0.573, sportsbooks 0.574.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 88 | 38 | +4.7% |
+| Kalshi any points cheaper than the books | 89 | 38 | +4.1% |
 | Kalshi 3+ points cheaper than the books | 6 | 2 | -9.0% |
 | Kalshi 5+ points cheaper than the books | 1 | 0 | -31.5% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1130 | 2.0 pts | 44 | 17 | -9.1% |
-| 48 h | 1139 | 1.9 pts | 39 | 16 | -5.3% |
-| 24 h | 1137 | 1.8 pts | 29 | 15 | +2.6% |
-| 6 h | 1140 | 1.2 pts | 7 | 5 | +20.0% |
-| 1 h | 1140 | 1.2 pts | 6 | 2 | -9.0% |
+| 72 h | 1151 | 2.0 pts | 44 | 17 | -9.1% |
+| 48 h | 1160 | 1.9 pts | 39 | 16 | -5.3% |
+| 24 h | 1158 | 1.8 pts | 29 | 15 | +2.6% |
+| 6 h | 1161 | 1.2 pts | 7 | 5 | +20.0% |
+| 1 h | 1161 | 1.1 pts | 6 | 2 | -9.0% |

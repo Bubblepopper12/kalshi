@@ -1,6 +1,6 @@
-# Kalshi La Liga history test (Dec 14, 2026)
+# Kalshi La Liga history test (Dec 15, 2026)
 
-1616 finished winner markets, priced before each game.
+1619 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -11,7 +11,7 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | 0–10¢ | 72 | 6% | 3% | -4.2% |
 | 10–20¢ | 196 | 15% | 16% | +0.2% |
 | 20–30¢ | 498 | 25% | 23% | -3.4% |
-| 30–40¢ | 395 | 33% | 31% | -3.6% |
+| 30–40¢ | 398 | 33% | 31% | -3.6% |
 | 40–50¢ | 190 | 44% | 46% | -0.3% |
 | 50–60¢ | 119 | 54% | 54% | -2.4% |
 | 60–70¢ | 62 | 64% | 63% | -3.0% |
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1574 Kalshi prices matched with closing sportsbook lines.
+1604 Kalshi prices matched with closing sportsbook lines.
 
 Prediction error (log loss, lower is better): Kalshi 0.558, sportsbooks 0.557.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 88 | 34 | +1.0% |
+| Kalshi any points cheaper than the books | 90 | 35 | +1.0% |
 | Kalshi 3+ points cheaper than the books | 4 | 1 | -9.5% |
 | Kalshi 5+ points cheaper than the books | 0 | 0 | +0.0% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1533 | 1.8 pts | 28 | 16 | +9.8% |
-| 48 h | 1547 | 1.6 pts | 23 | 13 | +8.7% |
-| 24 h | 1559 | 1.4 pts | 13 | 7 | +6.0% |
-| 6 h | 1571 | 1.2 pts | 4 | 2 | -5.6% |
-| 1 h | 1574 | 1.0 pts | 4 | 1 | -9.5% |
+| 72 h | 1563 | 1.8 pts | 29 | 16 | +8.3% |
+| 48 h | 1577 | 1.6 pts | 24 | 13 | +6.9% |
+| 24 h | 1589 | 1.4 pts | 14 | 7 | +3.1% |
+| 6 h | 1601 | 1.2 pts | 4 | 2 | -5.6% |
+| 1 h | 1604 | 1.0 pts | 4 | 1 | -9.5% |

@@ -1,4 +1,4 @@
-# Kalshi MLS history test (Dec 15, 2026)
+# Kalshi MLS history test (Dec 16, 2026)
 
 2139 finished winner markets, priced before each game.
 
@@ -25,7 +25,7 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1875 Kalshi prices matched with closing sportsbook lines.
+1878 Kalshi prices matched with closing sportsbook lines.
 
 Prediction error (log loss, lower is better): Kalshi 0.595, sportsbooks 0.593.
 

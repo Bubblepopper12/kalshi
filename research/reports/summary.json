@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:04:16+00:00",
+  "generated": "2026-12-16T20:04:20+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -187,8 +187,8 @@
     {
       "code": "NBA",
       "name": "NBA",
-      "markets": 3618,
-      "games": 1809,
+      "markets": 3620,
+      "games": 1810,
       "source": "",
       "tag": "kalshi-only",
       "verdict": "Kalshi-only test (no free sportsbook history for this league).",
@@ -197,7 +197,7 @@
         "Big favorites (70\u00a2 and up): 831 bets, 79% won, -2.0% per bet."
       ],
       "error": "",
-      "updated": "2026-12-16T04:52:57+00:00",
+      "updated": "2026-12-16T20:04:20+00:00",
       "buckets": [
         [
           0,
@@ -229,17 +229,17 @@
         ],
         [
           40,
-          538,
-          239.03999999999974,
+          539,
+          239.48999999999972,
           257,
-          8.392999999999995
+          7.924999999999995
         ],
         [
           50,
-          491,
-          268.6600000000003,
-          250,
-          -27.454999999999966
+          492,
+          269.2300000000003,
+          251,
+          -27.042999999999967
         ],
         [
           60,
@@ -928,7 +928,7 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,467 Kalshi markets from 8,501 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,469 Kalshi markets from 8,502 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
@@ -936,8 +936,8 @@
     "| 10\u201320\u00a2 | 2208 | 15% | 14% | -1.9% |",
     "| 20\u201330\u00a2 | 4864 | 25% | 25% | -1.7% |",
     "| 30\u201340\u00a2 | 3137 | 34% | 34% | -1.9% |",
-    "| 40\u201350\u00a2 | 2459 | 44% | 45% | -1.0% |",
-    "| 50\u201360\u00a2 | 2018 | 55% | 53% | -3.6% |",
+    "| 40\u201350\u00a2 | 2460 | 44% | 45% | -1.1% |",
+    "| 50\u201360\u00a2 | 2019 | 55% | 53% | -3.6% |",
     "| 60\u201370\u00a2 | 1810 | 64% | 62% | -3.5% |",
     "| 70\u201380\u00a2 | 1406 | 74% | 72% | -3.3% |",
     "| 80\u201390\u00a2 | 982 | 84% | 84% | -1.0% |",

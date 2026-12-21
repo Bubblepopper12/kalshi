@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T19:59:42+00:00",
+  "generated": "2026-12-21T19:59:53+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -739,8 +739,8 @@
     {
       "code": "BUNDESLIGA",
       "name": "Bundesliga",
-      "markets": 1293,
-      "games": 431,
+      "markets": 1302,
+      "games": 434,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
       "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 7 times in 1,203 prices).",
@@ -751,7 +751,7 @@
         "Big favorites (70\u00a2 and up): 64 bets, 75% won, -4.7% per bet."
       ],
       "error": "",
-      "updated": "2026-12-20T15:54:35+00:00",
+      "updated": "2026-12-21T19:59:53+00:00",
       "buckets": [
         [
           0,
@@ -769,31 +769,31 @@
         ],
         [
           20,
-          496,
-          124.08000000000008,
+          501,
+          125.34000000000007,
           120,
-          -10.865000000000013
+          -12.193000000000016
         ],
         [
           30,
-          211,
-          72.78000000000002,
+          212,
+          73.12000000000002,
           69,
-          -7.195000000000007
+          -7.551000000000007
         ],
         [
           40,
-          134,
-          59.11999999999996,
-          61,
-          -0.49699999999999855
+          136,
+          60.009999999999955,
+          63,
+          0.5780000000000014
         ],
         [
           50,
-          117,
-          63.040000000000035,
-          61,
-          -4.132000000000002
+          118,
+          63.59000000000003,
+          62,
+          -3.7000000000000024
         ],
         [
           60,
@@ -928,16 +928,16 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,706 Kalshi markets from 8,603 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,715 Kalshi markets from 8,606 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 937 | 5% | 7% | +1.2% |",
     "| 10\u201320\u00a2 | 2235 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4914 | 25% | 25% | -1.7% |",
-    "| 30\u201340\u00a2 | 3171 | 34% | 34% | -1.9% |",
-    "| 40\u201350\u00a2 | 2491 | 44% | 45% | -1.1% |",
-    "| 50\u201360\u00a2 | 2044 | 55% | 53% | -3.5% |",
+    "| 20\u201330\u00a2 | 4919 | 25% | 25% | -1.7% |",
+    "| 30\u201340\u00a2 | 3172 | 34% | 34% | -1.9% |",
+    "| 40\u201350\u00a2 | 2493 | 44% | 45% | -1.1% |",
+    "| 50\u201360\u00a2 | 2045 | 55% | 53% | -3.4% |",
     "| 60\u201370\u00a2 | 1836 | 64% | 62% | -3.4% |",
     "| 70\u201380\u00a2 | 1430 | 74% | 72% | -3.3% |",
     "| 80\u201390\u00a2 | 996 | 84% | 84% | -0.9% |",

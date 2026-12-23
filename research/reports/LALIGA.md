@@ -1,4 +1,4 @@
-# Kalshi La Liga history test (Dec 22, 2026)
+# Kalshi La Liga history test (Dec 23, 2026)
 
 1649 finished winner markets, priced before each game.
 

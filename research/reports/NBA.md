@@ -1,6 +1,6 @@
-# Kalshi NBA history test (Dec 22, 2026)
+# Kalshi NBA history test (Dec 23, 2026)
 
-3724 finished winner markets, priced before each game.
+3730 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -12,8 +12,8 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | 10–20¢ | 294 | 15% | 16% | -0.2% |
 | 20–30¢ | 402 | 25% | 24% | -2.2% |
 | 30–40¢ | 509 | 35% | 35% | -1.0% |
-| 40–50¢ | 553 | 44% | 48% | +1.5% |
-| 50–60¢ | 508 | 55% | 51% | -5.7% |
+| 40–50¢ | 554 | 44% | 48% | +1.5% |
+| 50–60¢ | 513 | 55% | 51% | -5.6% |
 | 60–70¢ | 544 | 64% | 62% | -3.7% |
 | 70–80¢ | 438 | 74% | 73% | -2.5% |
 | 80–90¢ | 315 | 84% | 81% | -4.0% |

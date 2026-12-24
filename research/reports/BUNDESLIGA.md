@@ -1,4 +1,4 @@
-# Kalshi Bundesliga history test (Dec 23, 2026)
+# Kalshi Bundesliga history test (Dec 24, 2026)
 
 1302 finished winner markets, priced before each game.
 

@@ -1,4 +1,4 @@
-# Kalshi Premier League history test (Dec 23, 2026)
+# Kalshi Premier League history test (Dec 24, 2026)
 
 1620 finished winner markets, priced before each game.
 

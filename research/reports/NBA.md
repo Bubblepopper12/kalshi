@@ -1,4 +1,4 @@
-# Kalshi NBA history test (Dec 24, 2026)
+# Kalshi NBA history test (Dec 25, 2026)
 
 3760 finished winner markets, priced before each game.
 

@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-24T17:30:26+00:00",
+  "generated": "2026-12-25T17:24:51+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
       "code": "NFL",
       "name": "NFL",
-      "markets": 1194,
-      "games": 597,
+      "markets": 1196,
+      "games": 598,
       "source": "nflverse (closing moneylines)",
       "tag": "none",
-      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 1,006 prices).",
+      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 1,008 prices).",
       "points": [
-        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1006 prices compared).",
+        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1008 prices compared).",
         "Buying whenever Kalshi was 3+ points cheaper than the books: 3 bets, 2 won, +36.0% per bet after fees.",
         "Cheap long shots (under 20\u00a2): 63 bets, 8% won, -7.1% per bet.",
-        "Big favorites (70\u00a2 and up): 224 bets, 77% won, -2.4% per bet."
+        "Big favorites (70\u00a2 and up): 225 bets, 77% won, -2.3% per bet."
       ],
       "error": "",
-      "updated": "2026-12-24T17:28:19+00:00",
+      "updated": "2026-12-25T17:24:51+00:00",
       "buckets": [
         [
           0,
@@ -35,10 +35,10 @@
         ],
         [
           20,
-          127,
-          31.639999999999997,
+          128,
+          31.919999999999998,
           34,
-          0.6219999999999989
+          0.32699999999999885
         ],
         [
           30,
@@ -70,10 +70,10 @@
         ],
         [
           70,
-          142,
-          105.08,
-          102,
-          -5.055999999999998
+          143,
+          105.81,
+          103,
+          -4.799999999999998
         ],
         [
           80,
@@ -928,18 +928,18 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,795 Kalshi markets from 8,645 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,797 Kalshi markets from 8,646 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 937 | 5% | 7% | +1.2% |",
     "| 10\u201320\u00a2 | 2241 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4934 | 25% | 25% | -1.7% |",
+    "| 20\u201330\u00a2 | 4935 | 25% | 25% | -1.7% |",
     "| 30\u201340\u00a2 | 3179 | 34% | 34% | -2.0% |",
     "| 40\u201350\u00a2 | 2505 | 44% | 45% | -1.0% |",
     "| 50\u201360\u00a2 | 2060 | 55% | 53% | -3.5% |",
     "| 60\u201370\u00a2 | 1841 | 64% | 62% | -3.4% |",
-    "| 70\u201380\u00a2 | 1441 | 74% | 72% | -3.4% |",
+    "| 70\u201380\u00a2 | 1442 | 74% | 72% | -3.4% |",
     "| 80\u201390\u00a2 | 1005 | 84% | 84% | -0.8% |",
     "| 90\u2013100\u00a2 | 652 | 94% | 96% | +0.6% |",
     "",

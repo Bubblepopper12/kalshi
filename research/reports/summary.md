@@ -1,15 +1,15 @@
-# Kalshi research: all leagues (Dec 24, 2026)
+# Kalshi research: all leagues (Dec 25, 2026)
 
 Finished games since Aug 1, 2025. Every price is Kalshi's last price before the game, and every return includes Kalshi's fee.
 
 ## NFL
 
-**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 1,006 prices).**
+**No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 1,008 prices).**
 
-- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1006 prices compared).
+- Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1008 prices compared).
 - Buying whenever Kalshi was 3+ points cheaper than the books: 3 bets, 2 won, +36.0% per bet after fees.
 - Cheap long shots (under 20¢): 63 bets, 8% won, -7.1% per bet.
-- Big favorites (70¢ and up): 224 bets, 77% won, -2.4% per bet.
+- Big favorites (70¢ and up): 225 bets, 77% won, -2.3% per bet.
 
 ## College football / CFP
 
@@ -88,18 +88,18 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## All leagues together
 
-20,795 Kalshi markets from 8,645 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
+20,797 Kalshi markets from 8,646 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 937 | 5% | 7% | +1.2% |
 | 10–20¢ | 2241 | 15% | 14% | -2.0% |
-| 20–30¢ | 4934 | 25% | 25% | -1.7% |
+| 20–30¢ | 4935 | 25% | 25% | -1.7% |
 | 30–40¢ | 3179 | 34% | 34% | -2.0% |
 | 40–50¢ | 2505 | 44% | 45% | -1.0% |
 | 50–60¢ | 2060 | 55% | 53% | -3.5% |
 | 60–70¢ | 1841 | 64% | 62% | -3.4% |
-| 70–80¢ | 1441 | 74% | 72% | -3.4% |
+| 70–80¢ | 1442 | 74% | 72% | -3.4% |
 | 80–90¢ | 1005 | 84% | 84% | -0.8% |
 | 90–100¢ | 652 | 94% | 96% | +0.6% |
 

@@ -1,4 +1,4 @@
-# Kalshi MLS history test (Dec 25, 2026)
+# Kalshi MLS history test (Dec 26, 2026)
 
 2142 finished winner markets, priced before each game.
 

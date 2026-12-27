@@ -1,6 +1,6 @@
-# Kalshi NFL history test (Dec 26, 2026)
+# Kalshi NFL history test (Dec 27, 2026)
 
-1202 finished winner markets, priced before each game.
+1206 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -10,13 +10,13 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 6 | 6% | 17% | +10.1% |
 | 10–20¢ | 57 | 15% | 7% | -8.9% |
-| 20–30¢ | 128 | 25% | 27% | +0.3% |
+| 20–30¢ | 130 | 25% | 27% | +0.7% |
 | 30–40¢ | 194 | 35% | 40% | +2.9% |
 | 40–50¢ | 201 | 44% | 46% | -0.1% |
 | 50–60¢ | 180 | 55% | 50% | -6.7% |
 | 60–70¢ | 211 | 64% | 62% | -3.9% |
-| 70–80¢ | 143 | 74% | 72% | -3.4% |
-| 80–90¢ | 70 | 84% | 83% | -2.0% |
+| 70–80¢ | 144 | 74% | 72% | -3.9% |
+| 80–90¢ | 71 | 84% | 83% | -1.7% |
 | 90–100¢ | 12 | 91% | 100% | +8.4% |
 
 If cheap buckets win less often than their price, longshots are overpriced.
@@ -25,9 +25,9 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from nflverse (closing moneylines).
 
-1014 Kalshi prices matched with closing sportsbook lines.
+1018 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.614, sportsbooks 0.609.
+Prediction error (log loss, lower is better): Kalshi 0.615, sportsbooks 0.610.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1012 | 2.3 pts | 40 | 27 | +5.3% |
-| 48 h | 1012 | 1.9 pts | 25 | 15 | -1.9% |
-| 24 h | 1012 | 1.6 pts | 14 | 11 | +10.6% |
-| 6 h | 1012 | 1.3 pts | 7 | 4 | -11.6% |
-| 1 h | 1012 | 1.1 pts | 1 | 1 | +10.3% |
+| 72 h | 1016 | 2.3 pts | 41 | 28 | +5.7% |
+| 48 h | 1016 | 1.9 pts | 25 | 15 | -1.9% |
+| 24 h | 1016 | 1.6 pts | 14 | 11 | +10.6% |
+| 6 h | 1016 | 1.3 pts | 7 | 4 | -11.6% |
+| 1 h | 1016 | 1.1 pts | 1 | 1 | +10.3% |

@@ -1,4 +1,4 @@
-# Kalshi Serie A history test (Dec 27, 2026)
+# Kalshi Serie A history test (Dec 28, 2026)
 
 1620 finished winner markets, priced before each game.
 

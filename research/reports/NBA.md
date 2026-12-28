@@ -1,6 +1,6 @@
-# Kalshi NBA history test (Dec 27, 2026)
+# Kalshi NBA history test (Dec 28, 2026)
 
-3786 finished winner markets, priced before each game.
+3810 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -9,15 +9,15 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 58 | 7% | 3% | -3.7% |
-| 10–20¢ | 296 | 15% | 16% | -0.4% |
-| 20–30¢ | 407 | 25% | 24% | -2.0% |
+| 10–20¢ | 298 | 15% | 16% | -0.1% |
+| 20–30¢ | 412 | 25% | 24% | -2.0% |
 | 30–40¢ | 520 | 35% | 35% | -1.0% |
-| 40–50¢ | 564 | 44% | 48% | +1.3% |
-| 50–60¢ | 521 | 55% | 51% | -5.4% |
-| 60–70¢ | 555 | 64% | 62% | -3.9% |
-| 70–80¢ | 444 | 74% | 73% | -2.6% |
-| 80–90¢ | 318 | 84% | 81% | -3.8% |
-| 90–100¢ | 103 | 92% | 98% | +5.1% |
+| 40–50¢ | 568 | 44% | 47% | +1.2% |
+| 50–60¢ | 526 | 55% | 51% | -5.3% |
+| 60–70¢ | 556 | 64% | 62% | -3.8% |
+| 70–80¢ | 448 | 74% | 73% | -2.6% |
+| 80–90¢ | 320 | 84% | 82% | -3.7% |
+| 90–100¢ | 104 | 92% | 97% | +4.2% |
 
 If cheap buckets win less often than their price, longshots are overpriced.
 

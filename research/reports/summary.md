@@ -22,8 +22,8 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 **Kalshi-only test (no free sportsbook history for this league).**
 
-- Cheap long shots (under 20¢): 354 bets, 14% won, -0.9% per bet.
-- Big favorites (70¢ and up): 865 bets, 79% won, -2.1% per bet.
+- Cheap long shots (under 20¢): 356 bets, 14% won, -0.7% per bet.
+- Big favorites (70¢ and up): 872 bets, 79% won, -2.2% per bet.
 
 ## Premier League
 
@@ -88,20 +88,20 @@ Finished games since Aug 1, 2025. Every price is Kalshi's last price before the 
 
 ## All leagues together
 
-20,889 Kalshi markets from 8,688 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
+20,913 Kalshi markets from 8,700 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).
 
 | Price | Markets | Average price | Actually won | Return per bet |
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 937 | 5% | 7% | +1.2% |
-| 10–20¢ | 2243 | 15% | 14% | -2.0% |
-| 20–30¢ | 4954 | 25% | 25% | -1.7% |
+| 10–20¢ | 2245 | 15% | 14% | -2.0% |
+| 20–30¢ | 4959 | 25% | 25% | -1.7% |
 | 30–40¢ | 3197 | 34% | 34% | -2.1% |
-| 40–50¢ | 2517 | 44% | 45% | -1.1% |
-| 50–60¢ | 2074 | 55% | 53% | -3.4% |
-| 60–70¢ | 1861 | 64% | 63% | -3.2% |
-| 70–80¢ | 1448 | 74% | 72% | -3.4% |
-| 80–90¢ | 1006 | 84% | 84% | -0.8% |
-| 90–100¢ | 652 | 94% | 96% | +0.6% |
+| 40–50¢ | 2521 | 44% | 45% | -1.1% |
+| 50–60¢ | 2079 | 55% | 53% | -3.4% |
+| 60–70¢ | 1862 | 64% | 63% | -3.2% |
+| 70–80¢ | 1452 | 74% | 72% | -3.4% |
+| 80–90¢ | 1008 | 84% | 84% | -0.8% |
+| 90–100¢ | 653 | 94% | 95% | +0.5% |
 
 Buying whenever Kalshi was 3+ points cheaper than the sportsbooks' closing line, in every league with sportsbook data: 58 bets, 29 won, +5.1% per bet after fees.
 

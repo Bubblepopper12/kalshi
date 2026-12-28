@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-27T17:09:41+00:00",
+  "generated": "2026-12-28T21:11:39+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
       "code": "NFL",
       "name": "NFL",
-      "markets": 1206,
-      "games": 603,
+      "markets": 1224,
+      "games": 612,
       "source": "nflverse (closing moneylines)",
       "tag": "none",
-      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 1,018 prices).",
+      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 3 times in 1,036 prices).",
       "points": [
-        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1018 prices compared).",
+        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1036 prices compared).",
         "Buying whenever Kalshi was 3+ points cheaper than the books: 3 bets, 2 won, +36.0% per bet after fees.",
         "Cheap long shots (under 20\u00a2): 63 bets, 8% won, -7.1% per bet.",
-        "Big favorites (70\u00a2 and up): 227 bets, 77% won, -2.6% per bet."
+        "Big favorites (70\u00a2 and up): 228 bets, 77% won, -2.4% per bet."
       ],
       "error": "",
-      "updated": "2026-12-27T17:08:10+00:00",
+      "updated": "2026-12-28T21:11:39+00:00",
       "buckets": [
         [
           0,
@@ -35,45 +35,45 @@
         ],
         [
           20,
-          130,
-          32.370000000000005,
+          131,
+          32.61000000000001,
           35,
-          0.8509999999999989
+          0.5979999999999989
         ],
         [
           30,
-          194,
-          68.26999999999998,
+          198,
+          69.75999999999998,
           77,
-          5.551999999999994
+          3.994999999999994
         ],
         [
           40,
-          201,
-          88.61,
-          92,
-          -0.18199999999999938
+          205,
+          90.33,
+          93,
+          -0.9729999999999994
         ],
         [
           50,
-          180,
-          98.88000000000001,
-          90,
-          -12.099000000000002
+          183,
+          100.59000000000002,
+          92,
+          -11.862
         ],
         [
           60,
-          211,
-          134.71,
-          130,
-          -8.200000000000024
+          216,
+          137.85999999999999,
+          135,
+          -6.434000000000024
         ],
         [
           70,
-          144,
-          106.57000000000001,
-          103,
-          -5.572999999999998
+          145,
+          107.33000000000001,
+          104,
+          -5.345999999999997
         ],
         [
           80,
@@ -928,18 +928,18 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,871 Kalshi markets from 8,679 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,889 Kalshi markets from 8,688 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 937 | 5% | 7% | +1.2% |",
     "| 10\u201320\u00a2 | 2243 | 15% | 14% | -2.0% |",
-    "| 20\u201330\u00a2 | 4953 | 25% | 25% | -1.7% |",
-    "| 30\u201340\u00a2 | 3193 | 34% | 34% | -2.0% |",
-    "| 40\u201350\u00a2 | 2513 | 44% | 45% | -1.1% |",
-    "| 50\u201360\u00a2 | 2071 | 55% | 53% | -3.4% |",
-    "| 60\u201370\u00a2 | 1856 | 64% | 63% | -3.3% |",
-    "| 70\u201380\u00a2 | 1447 | 74% | 72% | -3.4% |",
+    "| 20\u201330\u00a2 | 4954 | 25% | 25% | -1.7% |",
+    "| 30\u201340\u00a2 | 3197 | 34% | 34% | -2.1% |",
+    "| 40\u201350\u00a2 | 2517 | 44% | 45% | -1.1% |",
+    "| 50\u201360\u00a2 | 2074 | 55% | 53% | -3.4% |",
+    "| 60\u201370\u00a2 | 1861 | 64% | 63% | -3.2% |",
+    "| 70\u201380\u00a2 | 1448 | 74% | 72% | -3.4% |",
     "| 80\u201390\u00a2 | 1006 | 84% | 84% | -0.8% |",
     "| 90\u2013100\u00a2 | 652 | 94% | 96% | +0.6% |",
     "",

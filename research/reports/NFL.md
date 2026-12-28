@@ -1,6 +1,6 @@
-# Kalshi NFL history test (Dec 27, 2026)
+# Kalshi NFL history test (Dec 28, 2026)
 
-1206 finished winner markets, priced before each game.
+1224 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -10,12 +10,12 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | --- | --- | --- | --- | --- |
 | 0–10¢ | 6 | 6% | 17% | +10.1% |
 | 10–20¢ | 57 | 15% | 7% | -8.9% |
-| 20–30¢ | 130 | 25% | 27% | +0.7% |
-| 30–40¢ | 194 | 35% | 40% | +2.9% |
-| 40–50¢ | 201 | 44% | 46% | -0.1% |
-| 50–60¢ | 180 | 55% | 50% | -6.7% |
-| 60–70¢ | 211 | 64% | 62% | -3.9% |
-| 70–80¢ | 144 | 74% | 72% | -3.9% |
+| 20–30¢ | 131 | 25% | 27% | +0.5% |
+| 30–40¢ | 198 | 35% | 39% | +2.0% |
+| 40–50¢ | 205 | 44% | 45% | -0.5% |
+| 50–60¢ | 183 | 55% | 50% | -6.5% |
+| 60–70¢ | 216 | 64% | 62% | -3.0% |
+| 70–80¢ | 145 | 74% | 72% | -3.7% |
 | 80–90¢ | 71 | 84% | 83% | -1.7% |
 | 90–100¢ | 12 | 91% | 100% | +8.4% |
 
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from nflverse (closing moneylines).
 
-1018 Kalshi prices matched with closing sportsbook lines.
+1036 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.615, sportsbooks 0.610.
+Prediction error (log loss, lower is better): Kalshi 0.613, sportsbooks 0.608.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 93 | 72 | -0.4% |
+| Kalshi any points cheaper than the books | 94 | 73 | +0.1% |
 | Kalshi 3+ points cheaper than the books | 3 | 2 | +36.0% |
 | Kalshi 5+ points cheaper than the books | 2 | 1 | +48.9% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1016 | 2.3 pts | 41 | 28 | +5.7% |
-| 48 h | 1016 | 1.9 pts | 25 | 15 | -1.9% |
-| 24 h | 1016 | 1.6 pts | 14 | 11 | +10.6% |
-| 6 h | 1016 | 1.3 pts | 7 | 4 | -11.6% |
-| 1 h | 1016 | 1.1 pts | 1 | 1 | +10.3% |
+| 72 h | 1034 | 2.3 pts | 42 | 29 | +7.0% |
+| 48 h | 1034 | 2.0 pts | 27 | 16 | -1.0% |
+| 24 h | 1034 | 1.6 pts | 16 | 12 | +10.5% |
+| 6 h | 1034 | 1.3 pts | 8 | 5 | -3.2% |
+| 1 h | 1034 | 1.1 pts | 1 | 1 | +10.3% |

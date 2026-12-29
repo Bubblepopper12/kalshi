@@ -1,4 +1,4 @@
-# Kalshi Premier League history test (Dec 28, 2026)
+# Kalshi Premier League history test (Dec 29, 2026)
 
 1650 finished winner markets, priced before each game.
 
@@ -25,13 +25,13 @@ If cheap buckets win less often than their price, longshots are overpriced.
 
 Closing lines from football-data.co.uk (Pinnacle closing odds).
 
-1617 Kalshi prices matched with closing sportsbook lines.
+1647 Kalshi prices matched with closing sportsbook lines.
 
-Prediction error (log loss, lower is better): Kalshi 0.595, sportsbooks 0.595.
+Prediction error (log loss, lower is better): Kalshi 0.596, sportsbooks 0.596.
 
 | Rule | Bets | Won | Return per bet |
 | --- | --- | --- | --- |
-| Kalshi any points cheaper than the books | 94 | 36 | -2.1% |
+| Kalshi any points cheaper than the books | 98 | 38 | -1.8% |
 | Kalshi 3+ points cheaper than the books | 1 | 1 | +38.3% |
 | Kalshi 5+ points cheaper than the books | 0 | 0 | +0.0% |
 
@@ -44,8 +44,8 @@ A big early gap that buying would have profited from means Kalshi lags the books
 
 | Before kickoff | Prices | Avg gap | Kalshi 3+ pts below close | Won | Return per bet |
 | --- | --- | --- | --- | --- | --- |
-| 72 h | 1617 | 1.8 pts | 23 | 10 | +4.1% |
-| 48 h | 1617 | 1.7 pts | 16 | 11 | +26.4% |
-| 24 h | 1617 | 1.7 pts | 21 | 10 | +1.6% |
-| 6 h | 1617 | 1.3 pts | 8 | 3 | -9.2% |
-| 1 h | 1617 | 1.0 pts | 1 | 1 | +38.3% |
+| 72 h | 1647 | 1.8 pts | 24 | 11 | +5.8% |
+| 48 h | 1647 | 1.7 pts | 17 | 12 | +27.6% |
+| 24 h | 1647 | 1.7 pts | 22 | 11 | +3.6% |
+| 6 h | 1647 | 1.3 pts | 8 | 3 | -9.2% |
+| 1 h | 1647 | 1.0 pts | 1 | 1 | +38.3% |

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T23:00:09+00:00",
+  "generated": "2026-12-30T23:00:22+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -99,17 +99,17 @@
     {
       "code": "CFB",
       "name": "College football / CFP",
-      "markets": 5066,
-      "games": 2578,
+      "markets": 5074,
+      "games": 2582,
       "source": "",
       "tag": "kalshi-only",
       "verdict": "Kalshi-only test (no free sportsbook history for this league).",
       "points": [
-        "Cheap long shots (under 20\u00a2): 1033 bets, 10% won, +0.7% per bet.",
-        "Big favorites (70\u00a2 and up): 1516 bets, 84% won, -1.2% per bet."
+        "Cheap long shots (under 20\u00a2): 1035 bets, 10% won, +0.7% per bet.",
+        "Big favorites (70\u00a2 and up): 1518 bets, 84% won, -1.2% per bet."
       ],
       "error": "",
-      "updated": "2026-12-29T18:19:31+00:00",
+      "updated": "2026-12-30T23:00:22+00:00",
       "buckets": [
         [
           0,
@@ -120,10 +120,10 @@
         ],
         [
           10,
-          447,
-          66.51999999999992,
+          449,
+          66.84999999999992,
           59,
-          -11.631000000000002
+          -11.981000000000002
         ],
         [
           20,
@@ -134,10 +134,10 @@
         ],
         [
           30,
-          513,
-          176.6400000000001,
-          181,
-          -3.9410000000000136
+          515,
+          177.3100000000001,
+          182,
+          -3.6430000000000136
         ],
         [
           40,
@@ -155,10 +155,10 @@
         ],
         [
           60,
-          506,
-          326.6000000000002,
-          313,
-          -21.892999999999997
+          508,
+          327.9500000000002,
+          314,
+          -22.273999999999994
         ],
         [
           70,
@@ -169,10 +169,10 @@
         ],
         [
           80,
-          480,
-          405.31999999999977,
-          410,
-          0.10899999999999965
+          482,
+          407.00999999999976,
+          412,
+          0.3999999999999997
         ],
         [
           90,
@@ -928,19 +928,19 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,933 Kalshi markets from 8,709 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,941 Kalshi markets from 8,713 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
     "| 0\u201310\u00a2 | 937 | 5% | 7% | +1.2% |",
-    "| 10\u201320\u00a2 | 2246 | 15% | 14% | -2.0% |",
+    "| 10\u201320\u00a2 | 2248 | 15% | 14% | -2.0% |",
     "| 20\u201330\u00a2 | 4966 | 25% | 25% | -1.7% |",
-    "| 30\u201340\u00a2 | 3200 | 34% | 34% | -2.1% |",
+    "| 30\u201340\u00a2 | 3202 | 34% | 34% | -2.1% |",
     "| 40\u201350\u00a2 | 2522 | 44% | 45% | -1.1% |",
     "| 50\u201360\u00a2 | 2079 | 55% | 53% | -3.4% |",
-    "| 60\u201370\u00a2 | 1865 | 64% | 63% | -3.3% |",
+    "| 60\u201370\u00a2 | 1867 | 64% | 63% | -3.3% |",
     "| 70\u201380\u00a2 | 1456 | 74% | 72% | -3.3% |",
-    "| 80\u201390\u00a2 | 1009 | 84% | 84% | -0.7% |",
+    "| 80\u201390\u00a2 | 1011 | 84% | 84% | -0.7% |",
     "| 90\u2013100\u00a2 | 653 | 94% | 95% | +0.5% |",
     "",
     "Buying whenever Kalshi was 3+ points cheaper than the sportsbooks' closing line, in every league with sportsbook data: 58 bets, 29 won, +5.1% per bet after fees.",

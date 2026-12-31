@@ -1,6 +1,6 @@
-# Kalshi College football / CFP history test (Dec 30, 2026)
+# Kalshi College football / CFP history test (Dec 31, 2026)
 
-5074 finished winner markets, priced before each game.
+5078 finished winner markets, priced before each game.
 
 ## 1. Are cheap contracts overpriced? (longshot bias)
 
@@ -12,8 +12,8 @@ Buying at the pre-game ask price, including Kalshi's fee:
 | 10–20¢ | 449 | 15% | 13% | -2.7% |
 | 20–30¢ | 511 | 25% | 26% | +0.6% |
 | 30–40¢ | 515 | 34% | 35% | -0.7% |
-| 40–50¢ | 506 | 44% | 40% | -6.0% |
-| 50–60¢ | 481 | 55% | 57% | +0.0% |
+| 40–50¢ | 507 | 44% | 40% | -5.8% |
+| 50–60¢ | 484 | 55% | 57% | -0.1% |
 | 60–70¢ | 508 | 65% | 62% | -4.4% |
 | 70–80¢ | 523 | 75% | 72% | -3.5% |
 | 80–90¢ | 482 | 84% | 85% | +0.1% |

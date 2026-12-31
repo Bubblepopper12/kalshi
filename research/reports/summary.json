@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T18:15:41+00:00",
+  "generated": "2026-12-31T18:15:53+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -99,8 +99,8 @@
     {
       "code": "CFB",
       "name": "College football / CFP",
-      "markets": 5074,
-      "games": 2582,
+      "markets": 5078,
+      "games": 2584,
       "source": "",
       "tag": "kalshi-only",
       "verdict": "Kalshi-only test (no free sportsbook history for this league).",
@@ -109,7 +109,7 @@
         "Big favorites (70\u00a2 and up): 1518 bets, 84% won, -1.2% per bet."
       ],
       "error": "",
-      "updated": "2026-12-30T23:00:22+00:00",
+      "updated": "2026-12-31T18:15:53+00:00",
       "buckets": [
         [
           0,
@@ -141,17 +141,17 @@
         ],
         [
           40,
-          506,
-          224.15999999999985,
-          203,
-          -30.16400000000001
+          507,
+          224.57999999999984,
+          204,
+          -29.602000000000007
         ],
         [
           50,
-          481,
-          264.25000000000017,
-          273,
-          0.1409999999999878
+          484,
+          265.85000000000014,
+          274,
+          -0.5120000000000122
         ],
         [
           60,
@@ -928,7 +928,7 @@
   "pooled": [
     "## All leagues together",
     "",
-    "20,989 Kalshi markets from 8,732 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
+    "20,993 Kalshi markets from 8,734 games (NFL, College football / CFP, NBA, Premier League, Champions League, MLS, La Liga, Serie A, Bundesliga, Ligue 1).",
     "",
     "| Price | Markets | Average price | Actually won | Return per bet |",
     "| --- | --- | --- | --- | --- |",
@@ -936,8 +936,8 @@
     "| 10\u201320\u00a2 | 2253 | 15% | 14% | -2.1% |",
     "| 20\u201330\u00a2 | 4983 | 25% | 25% | -1.7% |",
     "| 30\u201340\u00a2 | 3207 | 34% | 34% | -2.1% |",
-    "| 40\u201350\u00a2 | 2527 | 44% | 45% | -1.1% |",
-    "| 50\u201360\u00a2 | 2086 | 55% | 53% | -3.4% |",
+    "| 40\u201350\u00a2 | 2528 | 44% | 45% | -1.0% |",
+    "| 50\u201360\u00a2 | 2089 | 55% | 53% | -3.4% |",
     "| 60\u201370\u00a2 | 1872 | 64% | 63% | -3.2% |",
     "| 70\u201380\u00a2 | 1459 | 74% | 72% | -3.3% |",
     "| 80\u201390\u00a2 | 1012 | 84% | 84% | -0.7% |",

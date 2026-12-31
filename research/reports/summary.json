@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T18:16:01+00:00",
+  "generated": "2026-12-31T18:16:17+00:00",
   "since": "2025-08-01",
   "leagues": [
     {
@@ -279,15 +279,15 @@
       "games": 560,
       "source": "football-data.co.uk (Pinnacle closing odds)",
       "tag": "none",
-      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,647 prices).",
+      "verdict": "No edge: Kalshi priced games almost exactly like the sportsbooks (3+ points cheaper only 1 time in 1,677 prices).",
       "points": [
-        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1647 prices compared).",
+        "Kalshi's pre-game prices were about as accurate as the sportsbooks' closing lines (1677 prices compared).",
         "Buying whenever Kalshi was 3+ points cheaper than the books: 1 bets, 1 won, +38.3% per bet after fees.",
         "Cheap long shots (under 20\u00a2): 233 bets, 14% won, -1.6% per bet.",
         "Big favorites (70\u00a2 and up): 58 bets, 71% won, -6.4% per bet."
       ],
       "error": "",
-      "updated": "2026-12-30T23:00:51+00:00",
+      "updated": "2026-12-31T18:16:17+00:00",
       "buckets": [
         [
           0,
